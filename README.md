@@ -1,5 +1,7 @@
 # Splice Lab
 
+**▶ Play it live: https://kevin-sotka.github.io/splice-lab/**
+
 A hybrid-creature mixer. Stitch a head, torso, and legs from a roster of cartoon
 humans and aliens into one body — exquisite-corpse meets sci-fi character creator.
 
